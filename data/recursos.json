@@ -1,1 +1,7 @@
-[]
+[
+  {
+    "titulo": "Introducción",
+    "tipo": "PDF",
+    "archivo": "pdf/introduccion-2.pdf"
+  }
+]
