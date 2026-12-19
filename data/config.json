@@ -7,9 +7,9 @@
   },
   "hero": {
     "imagen": "img/hero.webp",
-    "frasePrincipal": "“Una vida con propósito comienza desde adentro.\"",
+    "frasePrincipal": "En un pesebre nació la esperanza, En una cruz se reveló el amor más grande.",
     "fraseSecundaria": "Bienvenida! Hay mucho más por descubrir en vos. Un espacio para descubrir, crecer y transformar tu historia. ¡Comencemos juntas! Mujeres de Acción",
-    "colorPrincipal": "#3b3f45",
+    "colorPrincipal": "#000000",
     "colorSecundaria": "#4f6b58"
   },
   "categorias": [
